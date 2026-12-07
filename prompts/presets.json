@@ -1,0 +1,38 @@
+{
+  "brand": "Happy Wan Art",
+  "homepage": "https://happy-wan.art/",
+  "engines": "HappyWan 1.0 Preview, HappyHorse 1.0, and Wan 2.7 for stylized illustration-to-video",
+  "verified_specs": [
+    "Turns character art and illustrations into fluid stylized anime motion clips",
+    "Dual AI Video and AI Image tabs to keep character keyframes consistent",
+    "1080p MP4 export with synchronized sound effects and ambience",
+    "Transparent per-second credit pricing starting at $20/mo (900 credits) or $19.99 top-up",
+    "Browser-native workflow with Frame Extractor and GIF to Video utilities"
+  ],
+  "sample_prompts": [
+    {
+      "name": "Cinematic Push-In",
+      "mode": "text-to-video",
+      "resolution": "1080p",
+      "duration_sec": 6,
+      "audio": true,
+      "prompt": "Slow dolly-in across a sunlit coastal studio desk, gentle ocean breeze moving linen curtains, crisp ambient waves and soft room tone, natural 35mm film color"
+    },
+    {
+      "name": "Product Still Animation",
+      "mode": "image-to-video",
+      "resolution": "1080p",
+      "duration_sec": 5,
+      "audio": true,
+      "prompt": "Subtle orbital camera glide around the hero subject, soft studio rim light reflections, crisp minimal mechanical ambience, smooth steady motion"
+    },
+    {
+      "name": "Keyframe Transition",
+      "mode": "first-last-frame",
+      "resolution": "1080p",
+      "duration_sec": 8,
+      "audio": true,
+      "prompt": "Smooth unbroken transition from dusk city rooftop to illuminated night skyline, gradual warm tungsten glow, subtle urban wind soundscape"
+    }
+  ]
+}
