@@ -1,0 +1,5 @@
+site_name: "Happy Wan Art Technical Documentation"
+site_url: "https://happy-wan.art/"
+docs_dir: rtd-docs
+nav:
+  - Overview: index.md
